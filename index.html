@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gift Card Offers: Amazon, Walmart, Cash App &amp; Zelle Rewards</title>
+<meta name="description" content="Browse featured gift card and cash reward promotions from sponsors. Open an offer, review the sponsor's terms, and enter. US residents 18+.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#10192e; --ink-2:#1b2745; --paper:#fbf9f4; --card:#ffffff;
+  --text:#1c2438; --muted:#5b6479; --line:#e6e1d4;
+  --gold:#e3a72f; --gold-d:#b9801a; --green:#0f7a55;
+  --shadow:0 10px 30px rgba(16,25,46,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#0c1222; --card:#141c33; --text:#eef0f6; --muted:#a3acc2; --line:#263050; --shadow:0 10px 30px rgba(0,0,0,.35)}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--paper);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;line-height:1.15;letter-spacing:-.01em}
+
+/* top bar */
+.topbar{background:var(--ink);color:#d9deec;font-size:.82rem;text-align:center;padding:8px 16px}
+header.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:1.25rem;text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo i{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--gold),#f3cf79);display:grid;place-items:center;font-style:normal;color:var(--ink);font-size:1rem}
+.nav a.link{font-size:.92rem;font-weight:500;text-decoration:none;color:var(--muted);margin-left:22px}
+.nav a.link:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;text-decoration:none;border-radius:12px;padding:14px 24px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s;font-size:1rem}
+.btn-gold{background:var(--gold);color:#201500;box-shadow:0 6px 18px rgba(227,167,47,.35)}
+.btn-gold:hover{background:#efb43c;transform:translateY(-2px)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--ink-2);transform:translateY(-2px)}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(227,167,47,.28),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:80px;position:relative;z-index:1}
+.pill{display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 14px;border-radius:99px;font-size:.85rem;margin-bottom:20px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.7rem);margin-bottom:18px}
+.hero p.lead{font-size:1.12rem;color:#c9d0e4;max-width:52ch;margin-bottom:28px}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero small{display:block;margin-top:16px;color:#97a0ba;font-size:.82rem;max-width:56ch}
+.stack{position:relative;height:360px}
+.stack a{position:absolute;width:62%;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.45);border:3px solid rgba(255,255,255,.9);background:#fff;transition:transform .25s}
+.stack a img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.stack a:nth-child(1){left:0;top:10px;transform:rotate(-6deg)}
+.stack a:nth-child(2){right:0;top:0;transform:rotate(5deg)}
+.stack a:nth-child(3){left:14%;bottom:0;transform:rotate(-1deg)}
+.stack a:hover{transform:rotate(0) scale(1.04);z-index:3}
+
+/* trust strip */
+.trust{border-bottom:1px solid var(--line)}
+.trust .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px;padding-top:22px;padding-bottom:22px;font-size:.92rem;color:var(--muted)}
+.trust span{display:flex;align-items:center;gap:8px;font-weight:500}
+.trust b{color:var(--green)}
+
+section{padding:76px 0}
+.sec-head{max-width:640px;margin:0 auto 44px;text-align:center}
+.sec-head h2{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:12px}
+.sec-head p{color:var(--muted)}
+
+/* offers */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.offer{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.offer:hover{transform:translateY(-5px);border-color:var(--gold)}
+.offer .img{position:relative;background:linear-gradient(135deg,#1b2745,#2c3c68);aspect-ratio:4/3;overflow:hidden}
+.offer .img img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;left:12px;top:12px;background:var(--gold);color:#201500;font-weight:700;font-size:.8rem;padding:5px 12px;border-radius:99px}
+.offer .body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.offer h3{font-size:1.3rem}
+.offer p{color:var(--muted);font-size:.93rem;flex:1}
+.offer .btn{width:100%}
+.offer .fine{font-size:.74rem;color:var(--muted);text-align:center}
+
+/* steps */
+.steps{background:var(--card);border-block:1px solid var(--line)}
+.steps ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;counter-reset:s}
+.steps li{counter-increment:s;padding-top:18px;border-top:3px solid var(--gold)}
+.steps li::before{content:"Step " counter(s);display:block;font-weight:700;font-size:.85rem;color:var(--gold-d);margin-bottom:6px}
+.steps h3{font-size:1.2rem;margin-bottom:6px}
+.steps p{color:var(--muted);font-size:.95rem}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.why div{padding:6px 4px}
+.why h3{font-size:1.15rem;margin-bottom:6px}
+.why p{color:var(--muted);font-size:.95rem}
+
+/* faq */
+.faq{max-width:760px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;padding:0 20px}
+summary{cursor:pointer;font-weight:600;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--gold-d);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding-bottom:18px;color:var(--muted);font-size:.95rem}
+
+/* final cta */
+.final{background:var(--ink);color:#fff;text-align:center}
+.final h2{font-size:clamp(1.8rem,3.6vw,2.6rem);margin-bottom:12px}
+.final p{color:#c9d0e4;max-width:56ch;margin:0 auto 26px}
+
+footer{background:#0a1020;color:#98a1ba;font-size:.82rem;padding:40px 0}
+footer .wrap{display:grid;gap:14px}
+footer nav a{margin-right:18px;text-decoration:none}
+footer nav a:hover{color:#fff}
+
+/* sticky mobile cta */
+.sticky{display:none}
+@media(max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:48px;padding-bottom:56px}
+  .stack{height:280px;order:-1}
+  .nav a.link{display:none}
+  section{padding:56px 0}
+  .sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s}
+  .sticky.show{transform:none}
+  .sticky .btn{width:100%}
+  body{padding-bottom:70px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="topbar">Sponsored offers for U.S. residents 18+. Participation is free; sponsor terms apply.</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><i>★</i> RewardDrop</a>
+    <nav><a class="link" href="#offers">Offers</a><a class="link" href="#how">How it works</a><a class="link" href="#faq">FAQ</a>
+      <a class="btn btn-dark" style="padding:10px 18px;margin-left:22px;font-size:.9rem" href="#offers">View offers</a></nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="pill">4 featured gift card &amp; cash promotions</span>
+      <h1>Pick a gift card offer worth up to $1,000.</h1>
+      <p class="lead">Browse promotions for Amazon, Walmart, Cash App and Zelle in one place. Choose the one you want, open the sponsor's page, and read the entry steps before you begin.</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="#offers">Browse the offers</a>
+        <a href="#how" style="color:#c9d0e4;font-weight:600">See how it works</a>
+      </div>
+      <small>Winners are selected by the sponsors, not by this site. Entering does not guarantee a prize. Availability, eligibility and requirements are set by each sponsor.</small>
+    </div>
+    <div class="stack" aria-hidden="true">
+      <a href="#offers" tabindex="-1"><img referrerpolicy="no-referrer" data-fb="Amazon|$1,000|#ff9900" src="https://cdndn.s3.us-west-1.amazonaws.com/images/gYXbN1Ctq8_1796062116.webp" alt="" loading="eager"></a>
+      <a href="#offers" tabindex="-1"><img referrerpolicy="no-referrer" data-fb="Walmart|$1,000|#0071ce" src="https://cdndn.s3.us-west-1.amazonaws.com/images/LpWeA8NddX_1796061649.webp" alt="" loading="eager"></a>
+      <a href="#offers" tabindex="-1"><img referrerpolicy="no-referrer" data-fb="Cash App|$750|#00c244" src="https://cdndn.s3.us-west-1.amazonaws.com/images/9lcBHpfA6U_1794590323.webp" alt="" loading="eager"></a>
+    </div>
+  </div>
+</div>
+
+<div class="trust"><div class="wrap">
+  <span><b>✓</b> Free to browse</span>
+  <span><b>✓</b> Clear sponsor disclosures</span>
+  <span><b>✓</b> No account needed on this site</span>
+  <span><b>✓</b> Built for U.S. mobile and desktop</span>
+</div></div>
+
+<section id="offers">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Featured offers</h2>
+      <p>Each button opens a sponsor's page in a new tab. Read their rules and eligibility there before you enter.</p>
+    </div>
+    <div class="grid">
+      <article class="offer">
+        <div class="img"><span class="tag">$1,000</span><img referrerpolicy="no-referrer" data-fb="Amazon|$1,000|#ff9900" src="https://cdndn.s3.us-west-1.amazonaws.com/images/gYXbN1Ctq8_1796062116.webp" alt="Amazon gift card offer" loading="lazy" width="640" height="480"></div>
+        <div class="body">
+          <h3>Win a $1,000 Amazon Gift Card</h3>
+          <p>Shop millions of products with a chance at an Amazon gift card, from electronics to everyday essentials.</p>
+          <a class="btn btn-gold" href="https://www.mobilerewards.link/view.php?id=5547524&amp;pub=1274150" target="_blank" rel="sponsored nofollow noopener noreferrer">Enter this offer</a>
+          <span class="fine">Sponsored link. Terms apply.</span>
+        </div>
+      </article>
+      <article class="offer">
+        <div class="img"><span class="tag">$1,000</span><img referrerpolicy="no-referrer" data-fb="Walmart|$1,000|#0071ce" src="https://cdndn.s3.us-west-1.amazonaws.com/images/LpWeA8NddX_1796061649.webp" alt="Walmart gift card offer" loading="lazy" width="640" height="480"></div>
+        <div class="body">
+          <h3>Win a $1,000 Walmart Gift Card</h3>
+          <p>Groceries, home goods and more. A chance to cover a big shopping trip at Walmart.</p>
+          <a class="btn btn-gold" href="https://www.directcpi.com/view.php?id=5547522&amp;pub=1274150" target="_blank" rel="sponsored nofollow noopener noreferrer">Enter this offer</a>
+          <span class="fine">Sponsored link. Terms apply.</span>
+        </div>
+      </article>
+      <article class="offer">
+        <div class="img"><span class="tag">$750</span><img referrerpolicy="no-referrer" data-fb="Cash App|$750|#00c244" src="https://cdndn.s3.us-west-1.amazonaws.com/images/9lcBHpfA6U_1794590323.webp" alt="Cash App card offer" loading="lazy" width="640" height="480"></div>
+        <div class="body">
+          <h3>Claim Your $750 Cash App Card</h3>
+          <p>A promotion for a Cash App card you can use for everyday spending. See the sponsor's page for how to claim.</p>
+          <a class="btn btn-gold" href="https://www.cdnflair.com/view.php?id=5547380&amp;pub=1274150" target="_blank" rel="sponsored nofollow noopener noreferrer">Check this offer</a>
+          <span class="fine">Sponsored link. Terms apply.</span>
+        </div>
+      </article>
+      <article class="offer">
+        <div class="img"><span class="tag">$1,000</span><img referrerpolicy="no-referrer" data-fb="Zelle|$1,000|#6d1ed4" src="https://cdndn.s3.us-west-1.amazonaws.com/images/4IfV5j3Kds_1796061187.webp" alt="Zelle cash offer" loading="lazy" width="640" height="480"></div>
+        <div class="body">
+          <h3>Win $1,000 with Zelle</h3>
+          <p>A chance at $1,000 sent straight to your bank account through Zelle, if you meet the sponsor's requirements.</p>
+          <a class="btn btn-gold" href="https://www.cdnflair.com/view.php?id=5547521&amp;pub=1274150" target="_blank" rel="sponsored nofollow noopener noreferrer">Enter this offer</a>
+          <span class="fine">Sponsored link. Terms apply.</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="how">
+  <div class="wrap">
+    <div class="sec-head"><h2>How it works</h2><p>Three simple steps. Take your time on step two.</p></div>
+    <ol>
+      <li><h3>Choose an offer</h3><p>Pick the gift card or cash reward you'd actually use.</p></li>
+      <li><h3>Read the sponsor's terms</h3><p>The sponsor's page explains eligibility, entry requirements and any steps involved.</p></li>
+      <li><h3>Complete the entry</h3><p>Follow the sponsor's instructions. Prizes and winners are handled by the sponsor.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2>Why people start here</h2></div>
+    <div class="why">
+      <div><h3>All the offers in one view</h3><p>Compare four popular brands without hunting across sites.</p></div>
+      <div><h3>Plain-language disclosures</h3><p>We say up front that links are sponsored and results are not guaranteed.</p></div>
+      <div><h3>Fast on your phone</h3><p>Lightweight page with big tap targets, made for mobile browsing.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="steps" id="faq" style="border-bottom:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>Questions, answered</h2></div>
+    <div class="faq">
+      <details><summary>Is this site giving the prizes?</summary><p>No. We list promotions run by third-party sponsors. Each sponsor selects winners and delivers prizes under its own rules.</p></details>
+      <details><summary>Do I have to pay?</summary><p>Browsing this page is free. Some sponsor offers may ask you to complete additional steps or may include optional paid products. Read each sponsor's terms before continuing.</p></details>
+      <details><summary>Will I definitely win?</summary><p>No. Entering a promotion does not guarantee a prize. Odds depend on the sponsor and the number of entries.</p></details>
+      <details><summary>Who can participate?</summary><p>Offers are intended for U.S. residents aged 18 or older. Some sponsors set extra eligibility rules, such as state restrictions.</p></details>
+      <details><summary>Are you affiliated with Amazon, Walmart, Cash App or Zelle?</summary><p>No. All brand names and logos belong to their owners and are used only to describe the promotions. We are not affiliated with or endorsed by them.</p></details>
+      <details><summary>How do you make money?</summary><p>We may earn a commission when you take action on a sponsor's page. This does not cost you anything extra.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Ready to pick your offer?</h2>
+    <p>Choose the reward you want, review the sponsor's terms, and enter on their page.</p>
+    <a class="btn btn-gold" href="#offers">See all four offers</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Contact</a><a href="#">Do Not Sell My Info</a></nav>
+    <p><strong>Advertising disclosure:</strong> This website contains affiliate links. We may receive compensation if you click a link or complete an action on a sponsor's page. Offers, prizes, eligibility and terms are determined solely by each sponsor and may change or end at any time. No purchase may be necessary to enter a sweepstakes, but some sponsor promotions may require additional actions. Void where prohibited.</p>
+    <p>Amazon, Walmart, Cash App and Zelle are trademarks of their respective owners. This site is not affiliated with, sponsored or endorsed by them.</p>
+    <p>&copy; <span id="yr">2026</span> RewardDrop. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><a class="btn btn-gold" href="#offers">View gift card offers</a></div>
+
+<script>
+(function(){
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  // Fallback artwork if a remote image is blocked or fails to load
+  function fallback(i){
+    if(i.dataset.done||!i.dataset.fb) return; i.dataset.done=1;
+    var p=i.dataset.fb.split('|'), b=p[0], a=p[1], c=p[2];
+    var svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10192e"/><stop offset="1" stop-color="#2c3c68"/></linearGradient></defs><rect width="640" height="480" fill="url(#g)"/><circle cx="560" cy="60" r="150" fill="'+c+'" opacity=".18"/><g transform="rotate(-6 320 240)"><rect x="110" y="120" width="420" height="250" rx="26" fill="'+c+'"/><rect x="110" y="190" width="420" height="34" fill="#000" opacity=".15"/><text x="145" y="172" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#fff">'+b+'</text><text x="145" y="320" font-family="Georgia,serif" font-size="84" font-weight="700" fill="#fff">'+a+'</text><text x="145" y="352" font-family="Arial,sans-serif" font-size="20" fill="#fff" opacity=".85">Gift card offer</text></g></svg>';
+    i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+  }
+  document.querySelectorAll('img').forEach(function(i){
+    i.addEventListener('error',function(){fallback(i)});
+    if(i.complete&&i.naturalWidth===0) fallback(i);
+  });
+  setTimeout(function(){document.querySelectorAll('img').forEach(function(i){ if(i.complete&&i.naturalWidth===0) fallback(i); });},4000);
+  // Show sticky mobile CTA after hero, hide while offers are in view
+  var s = document.getElementById('sticky'), hero = document.querySelector('.hero'), offers = document.getElementById('offers');
+  if ('IntersectionObserver' in window && s) {
+    var heroGone = false, offersIn = false;
+    function upd(){ s.classList.toggle('show', heroGone && !offersIn); }
+    new IntersectionObserver(function(e){ heroGone = !e[0].isIntersecting; upd(); }).observe(hero);
+    new IntersectionObserver(function(e){ offersIn = e[0].isIntersecting; upd(); },{threshold:.15}).observe(offers);
+  }
+})();
+</script>
+</body>
+</html>
